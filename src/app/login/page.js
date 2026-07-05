@@ -13,7 +13,12 @@ export default function LoginPage() {
   const [error, setError] = useState(null)
 
   useEffect(() => {
-    supabase.auth.getSession().then(({ data: { session } }) => {
+    const timeout = new Promise((resolve) =>
+      setTimeout(() => resolve({ data: { session: null }, timedOut: true }), 8000)
+    )
+
+    Promise.race([supabase.auth.getSession(), timeout]).then((result) => {
+      const session = result?.data?.session
       if (session) {
         router.replace('/')
       } else {
