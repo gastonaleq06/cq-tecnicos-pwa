@@ -1,0 +1,19 @@
+{
+  "name": "CQ Técnicos",
+  "short_name": "CQ Técnicos",
+  "description": "App para técnicos de campo — CQ Ingeniería en Climatización",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F9FAFB",
+  "theme_color": "#FF7900",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

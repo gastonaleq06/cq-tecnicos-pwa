@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #FF7900;
+  --color-primary-50: #FFF3E8;
+  --color-primary-100: #FFE3C7;
+  --color-primary-400: #FF9433;
+  --color-primary-600: #E56C00;
+  --color-primary-700: #CC6000;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
